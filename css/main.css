@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding: 0;
+    border: 0;
+    box-sizing: 0;
+    -moz-box-sizing: 0;
+    -webkit-box-sizing: 0;
+
+}
+
+
+header {
+    
+    margin: 10px;
+    padding: 20px;
+    margin-bottom: 0px;
+    background-color:olive;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 2rem;
+   
+       
+}
+
+nav {
+   
+    position: fixed;
+    top: 100px;
+    margin-top: 0;
+    margin: 10px;
+    padding: 20px;
+    background-color: azure;
+    z-index: 100;
+    
+}   
+
+main{
+    
+    margin-top: 140px;
+          
+}
+
+h1,h2{
+    
+    margin: 10px;
+    padding: 20px;
+    background-color: darkolivegreen;
+}    
+.container {
+
+    margin-top: 90px;
+    margin: 10px;
+    padding: 20px;
+    font-size: medium;
+      
+}
+
+.contenido {
+   
+    margin-top: 100px;
+    margin: 10px;
+    padding: 20px;
+    background-color: darkgrey;
+    text-indent: 30px;
+    text-align: justify;
+    line-height: 2em;
+    width: 40%;
+    
+}
+
+
+
+section.box-content-box{
+    
+    position: absolute;
+    padding: 10px;
+    top: 20px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    display: inline;
+    width: 40%;
+}
+
+aside > article {
+    
+        float:right;
+    margin: 10px;
+    padding: 20px;
+    background-color: burlywood;
+    width: 40%;
+    height: 100%;
+       
+        
+}
+
+.box-content-box {
+    margin: 10px;
+    padding: 20px;
+    background-color: lightblue;
+}
+
+footer > p{
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
